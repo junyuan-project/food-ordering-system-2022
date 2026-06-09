@@ -1,0 +1,5 @@
+# Ignore the file containing secrets
+paypage/charge.php
+
+# Ignore the entire third-party stripe vendor folder
+paypage/vendor/
